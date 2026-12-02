@@ -1,0 +1,4 @@
+images/
+*.pt
+haarcascade_*.xml
+.ipynb_checkpoints/

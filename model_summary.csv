@@ -1,0 +1,4 @@
+model,avg_time_ms,total_objects,avg_objects_per_image,avg_confidence,unique_classes,high_conf_share(>=0.8)
+YOLOv8n,66.985,57,4.385,0.684,15,0.421
+YOLO11n,60.4,58,4.462,0.716,14,0.414
+RT-DETR-L,752.477,112,8.615,0.684,28,0.339

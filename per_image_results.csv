@@ -1,0 +1,40 @@
+model,image,time_ms,n_objects,objects,avg_conf,max_conf
+YOLOv8n,dog.jpg,64.3,4,"dog x1, bicycle x1, car x1, truck x1",0.709,0.908
+YOLOv8n,horses.jpg,63.3,5,horse x5,0.688,0.901
+YOLOv8n,person.jpg,57.0,3,"person x1, horse x1, dog x1",0.906,0.923
+YOLOv8n,eagle.jpg,60.9,1,bird x1,0.903,0.903
+YOLOv8n,giraffe.jpg,92.1,2,"zebra x1, giraffe x1",0.902,0.915
+YOLOv8n,kite.jpg,84.2,13,"person x8, kite x5",0.55,0.894
+YOLOv8n,bus.jpg,72.4,6,"person x4, bus x1, stop sign x1",0.656,0.873
+YOLOv8n,zidane.jpg,58.3,3,"person x2, tie x1",0.649,0.836
+YOLOv8n,messi.jpg,59.1,8,"person x7, sports ball x1",0.52,0.95
+YOLOv8n,fruits.jpg,82.4,3,orange x3,0.49,0.831
+YOLOv8n,birds_building.jpg,63.1,7,kite x7,0.384,0.501
+YOLOv8n,basketball.png,63.6,2,person x2,0.855,0.887
+YOLOv8n,book_text.png,50.1,0,-,,
+YOLO11n,dog.jpg,71.7,4,"dog x1, bicycle x1, truck x1, car x1",0.698,0.921
+YOLO11n,horses.jpg,68.7,5,horse x5,0.777,0.929
+YOLO11n,person.jpg,66.7,3,"horse x1, person x1, dog x1",0.912,0.928
+YOLO11n,eagle.jpg,54.2,1,bird x1,0.935,0.935
+YOLO11n,giraffe.jpg,79.5,2,"giraffe x1, zebra x1",0.894,0.904
+YOLO11n,kite.jpg,68.2,13,"person x7, kite x6",0.581,0.88
+YOLO11n,bus.jpg,62.1,5,"person x4, bus x1",0.837,0.94
+YOLO11n,zidane.jpg,50.6,3,"person x2, tie x1",0.691,0.84
+YOLO11n,messi.jpg,49.4,7,"person x6, sports ball x1",0.542,0.915
+YOLO11n,fruits.jpg,69.2,6,orange x6,0.573,0.817
+YOLO11n,birds_building.jpg,51.3,7,bird x7,0.366,0.455
+YOLO11n,basketball.png,53.4,2,person x2,0.782,0.895
+YOLO11n,book_text.png,40.2,0,-,,
+RT-DETR-L,dog.jpg,734.5,8,"bicycle x1, dog x1, truck x1, car x1, motorcycle x1, potted plant x1, cup x1, parking meter x1",0.546,0.963
+RT-DETR-L,horses.jpg,721.4,8,horse x8,0.698,0.961
+RT-DETR-L,person.jpg,731.7,3,"horse x1, person x1, dog x1",0.949,0.961
+RT-DETR-L,eagle.jpg,740.0,1,bird x1,0.963,0.963
+RT-DETR-L,giraffe.jpg,746.6,2,"giraffe x1, zebra x1",0.95,0.97
+RT-DETR-L,kite.jpg,737.1,21,"person x13, kite x8",0.719,0.94
+RT-DETR-L,bus.jpg,781.6,9,"person x4, tie x2, bus x1, fire hydrant x1, traffic light x1",0.643,0.955
+RT-DETR-L,zidane.jpg,754.6,4,"person x2, tie x2",0.89,0.947
+RT-DETR-L,messi.jpg,751.6,22,"person x21, sports ball x1",0.44,0.963
+RT-DETR-L,fruits.jpg,801.9,7,"orange x6, banana x1",0.613,0.949
+RT-DETR-L,birds_building.jpg,761.2,15,bird x15,0.613,0.815
+RT-DETR-L,basketball.png,737.8,8,"chair x3, person x2, remote x2, hair drier x1",0.516,0.963
+RT-DETR-L,book_text.png,782.2,4,"tv x1, laptop x1, book x1, cell phone x1",0.356,0.393
