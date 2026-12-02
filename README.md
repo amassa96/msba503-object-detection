@@ -43,12 +43,14 @@ The notebook downloads its images automatically, so the images are **not** store
 
 ## How to run
 ```bash
-git clone <this-repo-url>
-cd <repo>
-pip install ultralytics opencv-python pytesseract scikit-learn pandas matplotlib jupyter
+git clone https://github.com/amassa96/msba503-object-detection.git
+cd msba503-object-detection
+pip install ultralytics opencv-python~=4.10 pytesseract scikit-learn pandas matplotlib jupyter
 brew install tesseract        # macOS. On Windows, install from UB-Mannheim/tesseract
 jupyter notebook MSBA503_Object_Detection.ipynb
 ```
+OpenCV is pinned to 4.x because OpenCV 5 removed the Haar cascade face detector (`cv2.CascadeClassifier`) used in Part A(ii).
+
 Run all cells. Model weights (about 70 MB total) download automatically on the first run. No GPU is needed.
 
 ## Files
